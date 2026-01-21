@@ -26,6 +26,6 @@
     "@cloudflare/workers-types": "^4.20250121.0",
     "@expo/config": "^10.0.8",
     "@types/node": "^22.10.7",
-    "wrangler": "^3.105.0"
+    "wrangler": "^3.114.17"
   }
 }
